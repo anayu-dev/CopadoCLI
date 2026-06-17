@@ -26,7 +26,7 @@ to the plugin version and Copado org conventions they use.
 From a clone:
 
 ```bash
-python -m pip install -e .
+python3 -m pip install -e .
 copado-hx --version
 ```
 
@@ -225,13 +225,13 @@ The doctor verifies:
 Run tests:
 
 ```bash
-PYTHONPATH=src python -m unittest discover -s tests
+PYTHONPATH=src python3 -m unittest discover -s tests
 ```
 
 Run the CLI from source:
 
 ```bash
-PYTHONPATH=src python -m copado_hx --dry-run retrieve
+PYTHONPATH=src python3 -m copado_hx --dry-run retrieve
 ```
 
 ## License
